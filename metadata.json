@@ -1,0 +1,6 @@
+{
+  "name": "ZoomFresh",
+  "description": "An elegant supermarket ordering menu web application for fresh groceries, produce, and daily essentials.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

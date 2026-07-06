@@ -1,0 +1,25 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+.vibrant-shadow {
+  box-shadow: 6px 6px 0px #22C55E;
+}
+
+.card-shadow {
+  box-shadow: 4px 4px 0px #F97316;
+}
+
+.brutalist-input-shadow {
+  box-shadow: 4px 4px 0px rgba(0, 0, 0, 1);
+}
+
+.bg-mesh {
+  background-color: #F8FAF5;
+  background-image: radial-gradient(at 0% 0%, #DCFCE7 0px, transparent 50%), radial-gradient(at 100% 0%, #FFEDD5 0px, transparent 50%);
+}
+
